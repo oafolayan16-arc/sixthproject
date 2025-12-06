@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Store Landing Page</title>
+<link rel="stylesheet" href="stlye.css">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        /* GENERAL STYLES */
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            background-image: url('https://source.unsplash.com/1600x600/?store,shopping');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: bold;
+        }
+
+        /* PRODUCT CARDS */
+        .product-img {
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .card-title {
+            font-weight: bold;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #343a40;
+            color: white;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER / NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">My Online Store</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a href="#products" class="nav-link">Products</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div>
+            <h1>Shop the Best Deals Online</h1>
+            <p class="lead">Find top-quality products at amazing prices!</p>
+            <a href="#products" class="btn btn-warning btn-lg mt-3">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section id="products" class="container py-5">
+        <h2 class="text-center mb-4">Featured Products</h2>
+        <div class="row g-4">
+
+            <!-- PRODUCT 1 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="card shadow-sm">
+                    <img src="https://source.unsplash.com/400x300/?laptop" class="product-img card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">Laptop Pro</h5>
+                        <p class="card-text">High-performance laptop for all your computing needs.</p>
+                        <a href="#" class="btn btn-primary w-100">Shop Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 2 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="card shadow-sm">
+                    <img src="https://source.unsplash.com/400x300/?headphones" class="product-img card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">Wireless Headphones</h5>
+                        <p class="card-text">Enjoy your music with crystal clear sound quality.</p>
+                        <a href="#" class="btn btn-primary w-100">Shop Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 3 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="card shadow-sm">
+                    <img src="https://source.unsplash.com/400x300/?watch" class="product-img card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">Smart Watch</h5>
+                        <p class="card-text">Stay connected and track your fitness on the go.</p>
+                        <a href="#" class="btn btn-primary w-100">Shop Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCT 4 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="card shadow-sm">
+                    <img src="https://source.unsplash.com/400x300/?camera" class="product-img card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">Digital Camera</h5>
+                        <p class="card-text">Capture your favorite moments with high-definition clarity.</p>
+                        <a href="#" class="btn btn-primary w-100">Shop Now</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="container py-5">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <img src="https://source.unsplash.com/600x400/?store" class="img-fluid rounded" alt="">
+            </div>
+            <div class="col-md-6">
+                <h2>About Our Store</h2>
+                <p>We provide high-quality products at the best prices. Our mission is to make online shopping convenient and enjoyable for everyone.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="container py-5">
+        <h2 class="text-center mb-4">Contact Us</h2>
+        <form class="row g-3">
+            <div class="col-md-6">
+                <label class="form-label">Name</label>
+                <input type="text" class="form-control">
+            </div>
+            <div class="col-md-6">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control">
+            </div>
+            <div class="col-12">
+                <label class="form-label">Message</label>
+                <textarea class="form-control" rows="4"></textarea>
+            </div>
+            <div class="col-12 text-center">
+                <button class="btn btn-dark btn-lg mt-3">Send Message</button>
+            </div>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="text-center py-3 mt-5">
+        <p>© 2025 My Online Store | Follow us: 
+            <a href="#">Facebook</a> | 
+            <a href="#">Instagram</a> | 
+            <a href="#">Twitter</a>
+        </p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
